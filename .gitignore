@@ -1,0 +1,6 @@
+*.class
+*.o
+snake
+snake_basic
+snake_c
+run.sh
