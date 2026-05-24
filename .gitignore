@@ -3,4 +3,14 @@
 snake
 snake_basic
 snake_c
+snake_web
+snake_basic_web
+snake_java_web
+snake_python_web
+snake_cobol
+snake_cpp
+snake_go
+snake_rust
+snake_sdl
+snake_zig
 run.sh
